@@ -21,6 +21,7 @@ Building AI-native full-stack systems — from streaming runtimes & Agent event 
 ### 🏆 Honors & Awards
 
 - **Champion, Security Track — Anker Innovations 1st Hackathon Challenge (安克创新首届黑客松挑战赛 · 安防赛道冠军)** `2026`
+- **BayHack 2026（大湾区黑客松）四奖 — 企业原生 AI 共创奖 · 落地潜力奖 · 生活方式奖 · 硬件奖（迹域 TraceScope Vision）** `2026`
 - **Champion, AI³ Growth Journey Season 8** `2026`
 - **Champion, ConsensusHK** `2026`
 - **National Top 40, 2026 AI Pioneer Future Talent Competition (2026 AI 先锋未来人才大赛)** `2026`
@@ -86,9 +87,11 @@ Contributing across the AI/agent ecosystem — from MCP servers and the Vercel A
 
 ### 📌 Projects
 
-**[ParTrace Vision 驿站追迹](https://github.com/SUertee/partrace-vision)** — AI event-tracing agent for parcel stations `2026.10`
+**[ParTrace Vision 驿站追迹](https://github.com/TraceVisionLab/partrace-vision)** — AI event-tracing agent for parcel stations `2026.10` · [在线演示 Live Demo](https://tracevisionlab.github.io/bayhack-security/) · [TraceVisionLab](https://github.com/TraceVisionLab)
 
 > 🏆 Champion, Security Track — Anker Innovations 1st Hackathon. Android (Kotlin + Compose) + FastAPI + Agent package + Vision worker, PostgreSQL + pgvector, deployed on AWS.
+>
+> 2026.12 以「迹域 TraceScope Vision」参加 BayHack 大湾区黑客松，获企业原生 AI 共创奖、落地潜力奖、生活方式奖、硬件奖四奖；双摄边缘方案（Jetson Nano + RK3568）与 PC/H5 演示见 [bayhack-security](https://github.com/TraceVisionLab/bayhack-security)。
 
 - Anti-hallucination delivery: agent replies ship with deterministic cards assembled only from verified tool payloads; SSE run-event stream with snapshot-first + `Last-Event-ID` resume
 - Passwordless Aurora IAM auth: stdlib SigV4 presigning byte-identical to `aws rds generate-db-auth-token`, IMDSv2 role credentials, zero new dependencies
